@@ -20,7 +20,7 @@ const Services = () => {
 			key: "protocols",
 			icon: FileText,
 			color: "text-blue-600",
-			price: "0,000 L.E",
+			price: "4,000 L.E",
 		},
 		{
 			key: "thesis",
@@ -131,3 +131,4 @@ const Services = () => {
 };
 
 export default Services;
+
